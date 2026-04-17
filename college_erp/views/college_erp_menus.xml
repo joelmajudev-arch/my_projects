@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--main menu-->
+    <menuitem id ="menu_college_erp_root" name="College ERP"/>
+    <!--sub menu -->
+     <menuitem id ="menu_college_erp_student_management" name="Student Management" parent="menu_college_erp_root"/>
+ <!--sub menu with action-->
+     <menuitem id ="menu_college_erp_student" name="Student " parent="menu_college_erp_student_management"
+     action="action_college_erp"/>
+
+</odoo>

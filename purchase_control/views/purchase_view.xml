@@ -1,0 +1,26 @@
+<odoo>
+    <record id="purchase_order_form_inherit" model="ir.ui.view">
+        <field name="name">purchase.order.form.inherit.approval</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+
+            <xpath expr="//sheet/group" position="inside">
+                <field name="approval_state"/>
+            </xpath>
+
+            <xpath expr="//header" position="inside">
+                <button name="action_request_approval"
+                        type="object"
+                        string="Request Approval"
+                        class="btn-primary"/>
+
+                <button name="action_approve"
+                        type="object"
+                        string="Approve"
+                        class="btn-success"/>
+            </xpath>
+
+        </field>
+    </record>
+</odoo>
